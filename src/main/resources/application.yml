@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: ecom-application
+
+#==============================
+#DATABASE CONFIGURATION
+#==============================
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/ecom
+    username: root
+    password: root
+
+#==============================
+#JPA CONFIGURATION
+#==============================
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+#==============================
+#SERVER PORT CONFIGURATION
+#==============================
+
+server:
+  port: 8082
