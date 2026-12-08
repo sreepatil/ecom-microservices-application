@@ -1,8 +1,8 @@
 package com.ecom.ecom_application.service;
 
-import com.ecom.ecom_application.dto.AddressDTO;
-import com.ecom.ecom_application.dto.UserRequestDTO;
-import com.ecom.ecom_application.dto.UserResponseDTO;
+import com.ecom.ecom_application.dto.request.AddressDTO;
+import com.ecom.ecom_application.dto.request.UserRequestDTO;
+import com.ecom.ecom_application.dto.response.UserResponseDTO;
 import com.ecom.ecom_application.model.Address;
 import com.ecom.ecom_application.model.User;
 import com.ecom.ecom_application.repository.UserRepository;

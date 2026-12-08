@@ -1,7 +1,7 @@
 package com.ecom.ecom_application.controller;
 
-import com.ecom.ecom_application.dto.UserRequestDTO;
-import com.ecom.ecom_application.dto.UserResponseDTO;
+import com.ecom.ecom_application.dto.request.UserRequestDTO;
+import com.ecom.ecom_application.dto.response.UserResponseDTO;
 import com.ecom.ecom_application.service.UserService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
@@ -26,7 +26,6 @@ public class UserController {
     @PostMapping("/users")
     public ResponseEntity<String> createUser(@RequestBody UserRequestDTO requestDTO){
         userService.createUser(requestDTO);
-
         return ResponseEntity.status(201).body("User Created successful");
     }
 

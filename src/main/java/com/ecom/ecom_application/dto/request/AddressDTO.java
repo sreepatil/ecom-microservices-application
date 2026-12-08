@@ -1,4 +1,4 @@
-package com.ecom.ecom_application.dto;
+package com.ecom.ecom_application.dto.request;
 
 import lombok.AllArgsConstructor;
 import lombok.Getter;
