@@ -26,3 +26,25 @@ spring:
 
 server:
   port: 8082
+  shutdown: GRACEFUL
+
+#==============================
+# Actuator CONFIGURATION
+#==============================
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+#          - '*'      ==> for all endpoints
+
+  endpoint:
+    health:
+      show-details: ALWAYS
+    shutdown:
+      access: UNRESTRICTED
+
+  info:
+    env:
+      enabled: true
