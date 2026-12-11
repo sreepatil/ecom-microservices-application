@@ -7,18 +7,29 @@ spring:
 #==============================
 
   datasource:
-    url: jdbc:mysql://localhost:3306/ecom
+    url: jdbc:postgresql://localhost:5432/ecom_db?options=-c%20TimeZone=Asia/Kolkata
     username: root
     password: root
+
+# My Sql Configuration
+#  datasource:
+#    url: jdbc:mysql://localhost:3306/ecom
+#    username: root
+#    password: root
 
 #==============================
 #JPA CONFIGURATION
 #==============================
 
   jpa:
+    database: POSTGRESQL
+    database-platform: org.hibernate.dialect.PostgreSQLDialect  #--> it create query's as per db
     hibernate:
       ddl-auto: update
     show-sql: true
+
+  jackson:
+    time-zone: Asia/Kolkata
 
 #==============================
 #SERVER PORT CONFIGURATION
